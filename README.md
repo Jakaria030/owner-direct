@@ -2,7 +2,7 @@
 A simple landing web page that provide travel related services. 
 
 ## Live URL
-[Visit Owner Direct Website]()
+[Visit Owner Direct Website](https://jakaria030.github.io/owner-direct/)
 
 ## Preview
 ![Project Image](./assets/owner-direct.png)
